@@ -1,6 +1,10 @@
 Welcome to the GraphQuery wiki!
 
-Latest Tinkerpop API
+The full pic
+http://titan.thinkaurelius.com/
+
+Latest Tinkerpop stack & API
+http://tinkerpop.apache.org/
 http://tinkerpop.apache.org/docs/current/reference/#a-note-on-predicates
 
 Gremlin Docs
